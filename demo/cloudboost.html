@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudBoost Analytics - SaaS Demo</title>
+    <style>
+        /* CSS for responsive design */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .feature {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin: 10px;
+            padding: 20px;
+            flex: 1 1 300px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        /* Media queries for responsiveness */
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+
+            .feature {
+                margin: 10px 0;
+            }
+
+            header {
+                padding: 15px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to CloudBoost Analytics</h1>
+        <p>Your SaaS Solution for Real-Time Data Insights</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>About CloudBoost</h2>
+            <p>CloudBoost Analytics is a fictional SaaS platform designed to help businesses harness the power of data. With intuitive dashboards, AI-driven predictions, and seamless integrations, we make data analytics accessible to everyone.</p>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Real-Time Dashboards</h3>
+                <p>Visualize your data in real-time with customizable dashboards.</p>
+            </div>
+            <div class="feature">
+                <h3>AI Predictions</h3>
+                <p>Get actionable insights with machine learning-powered forecasts.</p>
+            </div>
+            <div class="feature">
+                <h3>Easy Integrations</h3>
+                <p>Connect to your favorite tools like Google Analytics, Salesforce, and more.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Get Started</h2>
+            <button id="signupBtn">Sign Up Now</button>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 CloudBoost Analytics. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple JavaScript for interactivity
+        document.getElementById('signupBtn').addEventListener('click', function() {
+            alert('Thank you for your interest! This is a demo signup.');
+        });
+    </script>
+</body>
+</html>
